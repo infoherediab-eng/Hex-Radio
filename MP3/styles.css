@@ -1,0 +1,108 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    width: 100%;
+
+    background: url("./img/eyadek_background_is_black_and_a_abstract_liquid_glass_feel_rep_5de475d7-68ba-41f5-bcf9-f1458cdd71f2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    font-family: "Public Sans", sans-serif;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    position: relative;
+}
+
+body::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+}
+
+.reproductor-musica{
+    width: 350px;
+
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+
+    padding: 35px 25px;
+    border-radius: 20px;
+
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.reproductor-musica h1{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.reproductor-musica p{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 30px;
+}
+
+audio{
+    display: none;
+}
+
+#progreso{
+    width: 100%;
+    height: 6px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.controles{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button{
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.35);
+
+    background: rgba(255,255,255,0.12);
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: .3s ease;
+}
+
+button:hover{
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.05);
+}
+
+button i{
+    font-size: 28px;
+}
