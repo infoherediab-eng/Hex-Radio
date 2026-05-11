@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de Música</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="icon" href="img/white.svg" type="image/x-icon" />
+</head>
+<body>
+
+    <section class="reproductor-musica">
+
+        <h1>Título</h1>
+        <p>Nombre</p>
+
+        <audio id="cancion"></audio>
+
+        <input type="range" value="0" id="progreso">
+
+        <div class="controles">
+
+            <button class="atras">
+                <i class="bi bi-rewind-circle"></i>
+            </button>
+
+            <button class="boton-reproducir-pausar">
+                <i class="bi bi-play-circle" id="iconoControl"></i>
+            </button>
+
+            <button class="adelante">
+                <i class="bi bi-fast-forward-circle"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
